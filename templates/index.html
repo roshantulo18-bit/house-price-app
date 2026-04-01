@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>House Price Prediction</title>
+</head>
+<body>
+
+<h2>🏠 House Price Prediction</h2>
+
+<form action="/predict" method="post">
+
+    Area: <input type="text" name="area"><br><br>
+    Bedrooms: <input type="text" name="bedrooms"><br><br>
+    Bathrooms: <input type="text" name="bathrooms"><br><br>
+    Stories: <input type="text" name="stories"><br><br>
+
+    Main Road:
+    <select name="mainroad">
+        <option value="yes">Yes</option>
+        <option value="no">No</option>
+    </select><br><br>
+
+    Guest Room:
+    <select name="guestroom">
+        <option value="yes">Yes</option>
+        <option value="no">No</option>
+    </select><br><br>
+
+    Basement:
+    <select name="basement">
+        <option value="yes">Yes</option>
+        <option value="no">No</option>
+    </select><br><br>
+
+    Hot Water Heating:
+    <select name="hotwaterheating">
+        <option value="yes">Yes</option>
+        <option value="no">No</option>
+    </select><br><br>
+
+    Air Conditioning:
+    <select name="airconditioning">
+        <option value="yes">Yes</option>
+        <option value="no">No</option>
+    </select><br><br>
+
+    Parking: <input type="text" name="parking"><br><br>
+
+    Preferred Area:
+    <select name="prefarea">
+        <option value="yes">Yes</option>
+        <option value="no">No</option>
+    </select><br><br>
+
+    Furnishing Status:
+    <select name="furnishingstatus">
+        <option value="furnished">Furnished</option>
+        <option value="semi-furnished">Semi-Furnished</option>
+        <option value="unfurnished">Unfurnished</option>
+    </select><br><br>
+
+    <button type="submit">Predict Price</button>
+
+</form>
+
+<h3>{{ prediction_text }}</h3>
+
+</body>
+</html>
